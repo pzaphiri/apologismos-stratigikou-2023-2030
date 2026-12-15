@@ -2,141 +2,215 @@
 <html lang="el">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Απολογισμός Σχεδίου 2023-2030</title>
-<meta name="claude:search" content="Δημόσιος απολογισμός του Στρατηγικού Προγραμματισμού Ανάπτυξης 2023-2030 του Τεχνολογικού Πανεπιστημίου Κύπρου. Μια ελιά με 168 φύλλα δείχνει την κατάσταση κάθε ενέργειας σε έξι πυλώνες. Ο επισκέπτης αναζητά, φιλτράρει και διαβάζει τι έγινε. Strategic plan progress report, accountability website.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Advent+Pro:wght@600;700&family=Open+Sans:wght@400;600;700&display=swap">
+<meta name="claude:search" content="Δημόσιος απολογισμός του Στρατηγικού Προγραμματισμού Ανάπτυξης 2023-2030 του Τεχνολογικού Πανεπιστημίου Κύπρου. Ο επισκέπτης βλέπει τον συνολικό βαθμό υλοποίησης, φιλτράρει ανά πυλώνα και κατάσταση, αναζητά και ανοίγει κάθε ενέργεια. Γαλάζια μπάντα με ψηφιδωτό 168 τετραγώνων, λίστα με αναπτυσσόμενες κάρτες. Strategic plan report card, scorecard.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#151a0c);--ink:light-dark(#1d2610,#eef2dc);--soft:light-dark(#56603f,#b5bf98);--line:light-dark(#d5dcb8,#3a4524);--field:light-dark(#dbe566,#26310f);--leaf:light-dark(#2f4a12,#cfe05a);--pale:light-dark(#a9b93c,#55682a);--wood:light-dark(#5b5a3a,#8c8a64);--olive:light-dark(#6a2c91,#d39bf2);--on:light-dark(#fff,#1b2310)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1726);--ink:light-dark(#10223a,#e8f0f8);--mute:light-dark(#4a5b70,#a9b8c9);--sky:#4fb3e8;--skyd:light-dark(#1f6f9e,#7cc8f0);--band:light-dark(#4fb3e8,#123a5a);--bandink:light-dark(#0b1a2c,#ffffff);--or:#ff7a1a;--orink:light-dark(#b34d00,#ffa35c);--line:light-dark(#d7e3ee,#22374f);--card:light-dark(#f4f9fd,#10213a);--ok:light-dark(#1e7a46,#5fd193);--part:light-dark(#b35c00,#ffaa55);--no:light-dark(#b3261e,#ff7b73)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:16px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Open Sans",system-ui,sans-serif;overflow-x:clip}
-.band{padding:clamp(34px,5vw,68px) max(5vw,16px)}.in{max-width:1200px;margin:auto}
-h1,h2,h3{font-family:"Advent Pro","Open Sans",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
-h2{font-size:clamp(30px,4vw,42px)}p{margin:0 0 12px;max-width:68ch}
-a{color:inherit}:focus-visible{outline:3px solid var(--olive);outline-offset:2px}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;line-height:1.08;margin:0}
+a{color:var(--skyd)}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--bg);padding:10px 14px;z-index:9}.skip:focus{left:16px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
+<a class="skip" href="#explore">Μετάβαση στις ενέργειες</a>
+
 <style>
-.hero{background:var(--field);padding-block:clamp(26px,3vw,44px) 0}
-.hero .in{display:grid;gap:10px 40px}
-.hero small{font-size:16px;font-weight:600}
-.hero h1{font-size:clamp(34px,4.6vw,52px);margin:12px 0 16px}
-.hero p{font-size:17px}
-.key{display:grid;gap:7px;font-size:15px;margin-top:18px}.key span{display:flex;gap:10px;align-items:center}.key svg{width:34px;height:18px;flex:none}
-#tree{display:block;width:100%;height:auto}
-#tree g[data-k]{cursor:pointer}
-#tree g[data-k]:hover .lf,#tree g[data-k]:focus .lf{fill:var(--olive)}#tree g:focus{outline:none}
-.say{min-height:52px;font-weight:600;font-size:15px;line-height:1.4;margin:14px 0 0}
-@media(max-width:899px){.say{display:none}}
-@media(min-width:900px){.hero .in{grid-template-columns:minmax(0,5fr) minmax(0,8fr);align-items:center}}
+nav.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;gap:18px;align-items:center;padding:10px max(5vw,16px);flex-wrap:wrap}
+nav.top b{font-family:Outfit,Inter,sans-serif;font-size:17px;margin-right:auto}
+nav.top a{text-decoration:none;color:var(--ink);font-weight:500;padding:8px 2px}
+nav.top a:hover{color:var(--skyd)}
 </style>
-<header class="band hero"><div class="in">
- <div>
-  <small>Τεχνολογικό Πανεπιστήμιο Κύπρου</small>
-  <h1>92 από τις 168 ενέργειες του Σχεδίου 2023‑2030 έχουν υλοποιηθεί</h1>
-  <p>Κάθε φύλλο της ελιάς είναι μια ενέργεια του Στρατηγικού Προγραμματισμού Ανάπτυξης. Πατήστε ένα φύλλο για να δείτε τι έγινε ή έναν αριθμό για ολόκληρο τον πυλώνα.</p>
-  <div class="key">
-   <span><svg viewBox="0 0 34 18"><path d="M1 9Q13 -3 33 9Q13 21 1 9Z" fill="var(--leaf)"/></svg>Υλοποιήθηκε (92)</span>
-   <span><svg viewBox="0 0 34 18"><path d="M1 9Q13 -3 33 9Q13 21 1 9Z" fill="var(--pale)"/><path d="M1 9Q8 2 20 9Q8 16 1 9Z" fill="var(--leaf)"/></svg>Μερικώς, ανάλογα με την πρόοδο (72)</span>
-   <span><svg viewBox="0 0 34 18"><path d="M2 9Q13 -2 32 9Q13 20 2 9Z" fill="none" stroke="var(--leaf)" stroke-width="1.5"/></svg>Δεν ξεκίνησε (4)</span>
-   <span><svg viewBox="0 0 34 18"><ellipse cx="17" cy="9" rx="9" ry="7" fill="var(--olive)"/></svg>Στρατηγικός στόχος με όλες τις ενέργειες υλοποιημένες</span>
-  </div>
-  <p class="say" id="say" aria-live="polite"></p>
- </div>
- <svg id="tree" viewBox="28 72 944 672" role="group" aria-label="Ελιά με τις 168 ενέργειες ανά πυλώνα"></svg>
+<nav class="top" aria-label="Κύρια πλοήγηση"><div class="wrap">
+<b>ΤΕΠΑΚ · Απολογισμός 2023–2030</b>
+<a href="#pillars">Πυλώνες</a><a href="#explore">Οι 168 ενέργειες</a><a href="#method">Μεθοδολογία</a>
+</div></nav>
+
+<style>
+.hero{background:var(--band);color:var(--bandink)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero p.k{margin:0 0 10px;font-weight:600;opacity:.85}
+.hero h1{font-size:clamp(32px,4.6vw,52px);margin-bottom:16px}
+.hero p.lead{font-size:17px;max-width:60ch;margin:0 0 22px}
+.big{display:flex;gap:clamp(16px,3vw,36px);flex-wrap:wrap}
+.big div{font-size:15px}.big strong{display:block;font-family:Outfit,Inter,sans-serif;font-size:clamp(34px,4vw,48px);line-height:1}
+.big .pc strong{color:light-dark(#0b1a2c,#ffd2b0)}
+.waf{background:light-dark(#ffffff,#0b1726);border-radius:18px;padding:clamp(14px,2vw,24px);box-shadow:0 18px 40px -20px rgba(0,0,0,.45)}
+.waf h2{font-size:18px;color:var(--ink);margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(31px,1fr));gap:4px}
+.grid button{aspect-ratio:1;border:0;border-radius:6px;font:600 10px Inter;letter-spacing:-.2px;color:#fff;cursor:pointer;padding:0;min-height:30px}
+.grid button.Υλοποιήθηκε{background:var(--ok)}.grid button.Μερικώς{background:var(--part)}.grid button.Δεν{background:var(--no)}
+:root .grid button{color:light-dark(#fff,#0b1726)}
+.leg{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px;font-size:14px;color:var(--ink)}
+.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero"><div class="wrap">
+<div>
+<p class="k">Στρατηγικός Προγραμματισμός Ανάπτυξης ΤΕΠΑΚ 2023-2030</p>
+<h1>Στρατηγικός Προγραμματισμός 2023‑2030: πού βρισκόμαστε</h1>
+<p class="lead">Το Σχέδιο έχει 168 ενέργειες σε έξι πυλώνες και φτάνει έως το 2030. Εδώ καταγράφεται, για καθεμιά, τι προβλέπει, τι έχει γίνει και πού βρίσκεται σήμερα.</p>
+<div class="big">
+<div class="pc"><strong id="kpc">≈83%</strong>συνολική υλοποίηση</div>
+<div><strong id="ky">92</strong>υλοποιήθηκαν</div>
+<div><strong id="km">72</strong>μερικώς</div>
+<div><strong id="kz">4</strong>δεν ξεκίνησαν</div>
+</div>
+</div>
+<figure class="waf" style="margin:0">
+<h2>Οι 168 ενέργειες με μια ματιά</h2>
+<div class="grid" id="waf" aria-label="Ψηφιδωτό των 168 ενεργειών· επιλέξτε μία για λεπτομέρειες"></div>
+<figcaption class="leg"><span><i style="background:var(--ok)"></i>Υλοποιήθηκε</span><span><i style="background:var(--part)"></i>Μερικώς</span><span><i style="background:var(--no)"></i>Δεν ξεκίνησε</span></figcaption>
+</figure>
 </div></header>
 
 <style>
-.pil{margin-top:26px}
-.pil button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:8px 14px;align-items:center;padding:16px 0;border-top:1px solid var(--line)}
-.pil button:focus-visible{outline:3px solid var(--olive)}
-.pil b{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--olive);color:var(--on);font:700 22px "Advent Pro",sans-serif}
-.pil h3{font-size:22px}.pil button:hover h3{text-decoration:underline}
-.pil strong{font:700 24px "Advent Pro",sans-serif;white-space:nowrap}
-.bar{grid-column:2/-1;display:flex;height:14px;border-radius:7px;overflow:hidden;border:1.5px solid var(--leaf)}.bar i{background:var(--leaf)}.bar u{background:var(--pale)}
-.pil small{grid-column:2/-1;font-size:14px;color:var(--soft)}
+#pillars h2,#explore h2,#method h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:8px}
+.sub{color:var(--mute);margin:0 0 26px;max-width:70ch}
+.pl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:18px}
+.pl button{all:unset;cursor:pointer;display:block;background:var(--card);border-radius:16px;padding:20px}
+.pl button:focus-visible{outline:3px solid var(--or)}
+.pl h3{font-size:19px;margin:6px 0 14px;min-height:2.2em}
+.pl .n{font-size:14px;color:var(--mute)}
+.pl .v{font-family:Outfit,Inter,sans-serif;font-size:40px;line-height:1}
+.bar{height:12px;border-radius:6px;background:var(--line);overflow:hidden;display:flex;margin:12px 0 8px}
+.bar span{display:block;height:100%}
 </style>
-<section class="band"><div class="in"><h2>Οι έξι πυλώνες</h2><div class="pil" id="pil"></div></div></section>
+<section class="band" id="pillars"><div class="wrap">
+<h2>Έξι πυλώνες, 168 ενέργειες</h2>
+<p class="sub">Ο μέσος βαθμός υλοποίησης ανά πυλώνα. Επιλέξτε έναν πυλώνα για να δείτε τις ενέργειες του.</p>
+<div class="pl" id="pl"><p>Φόρτωση στοιχείων…</p></div>
+</div></section>
 
 <style>
-.facts{background:var(--field)}
-.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:30px 40px;margin-top:28px}
-.fg p{margin:0}.fg b{display:block;font:700 clamp(36px,4vw,48px)/1 "Advent Pro",sans-serif;margin-bottom:8px}
+#facts{background:var(--band);color:var(--bandink)}
+#facts h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:24px}
+.fx{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:26px 36px}
+.fx p{margin:0}.fx strong{display:block;font:600 clamp(32px,3.6vw,44px)/1.05 Outfit,Inter,sans-serif;margin-bottom:6px}
 </style>
-<section class="band facts"><div class="in"><h2>Τι άλλαξε από την αρχή του Σχεδίου</h2><div class="fg">
- <p><b>€125 εκατ.</b>δανειακές συμφωνίες με την Ευρωπαϊκή Τράπεζα Επενδύσεων, τον Σεπτέμβριο 2024</p>
- <p><b>€16,2 εκατ.</b>ευρωπαϊκή επιχορήγηση από τον Μηχανισμό Δίκαιης Μετάβασης, τον Νοέμβριο 2026</p>
- <p><b>301-400</b>θέση στο THE Impact 2026, από 601-800 έναν χρόνο πριν</p>
- <p><b>2 νόμοι</b>που άνοιξαν τα ξενόγλωσσα προγράμματα (2025) και τους τεχνοβλαστούς (2026)</p>
- <p><b>54 δράσεις</b>στο νέο σχέδιο για τους ερευνητές, μετά την ευρωπαϊκή επαναπιστοποίηση HRS4R</p>
- <p><b>Νέα Σχολή</b>Θαλάσσιων Επιστημών, Τεχνολογίας και Βιώσιμης Ανάπτυξης στη Λάρνακα</p>
+<section class="band" id="facts"><div class="wrap">
+<h2>Τι άλλαξε από την αρχή του Σχεδίου</h2>
+<div class="fx">
+<p><strong>€125 εκατ.</strong>δανειακές συμφωνίες με την Ευρωπαϊκή Τράπεζα Επενδύσεων, τον Σεπτέμβριο 2024</p>
+<p><strong>€16,2 εκατ.</strong>ευρωπαϊκή επιχορήγηση από τον Μηχανισμό Δίκαιης Μετάβασης, τον Νοέμβριο 2026</p>
+<p><strong>301-400</strong>θέση στο THE Impact 2026, από 601-800 έναν χρόνο πριν</p>
+<p><strong>2 νόμοι</strong>που άνοιξαν τα ξενόγλωσσα προγράμματα (2025) και τους τεχνοβλαστούς (2026)</p>
+<p><strong>54 δράσεις</strong>στο νέο σχέδιο για τους ερευνητές, μετά την ευρωπαϊκή επαναπιστοποίηση HRS4R</p>
+<p><strong>Νέα Σχολή</strong>Θαλάσσιων Επιστημών, Τεχνολογίας και Βιώσιμης Ανάπτυξης στη Λάρνακα</p>
 </div></div></section>
 
 <style>
-.tools{display:grid;gap:12px;margin:24px 0 10px}
-.tools input,.tools select{width:100%;min-height:46px;font:16px "Open Sans",sans-serif;padding:8px 14px;border:1.5px solid var(--soft);border-radius:6px;background:var(--bg);color:var(--ink)}
-@media(min-width:760px){.tools{grid-template-columns:2fr 2fr 1fr}}
-#cnt{color:var(--soft);font-size:15px}
-#list h3{font-size:24px;margin:34px 0 10px}
-details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}
-summary{display:grid;grid-template-columns:36px minmax(0,1fr);gap:4px 12px;align-items:center;padding:13px 0;cursor:pointer;list-style:none;min-height:44px}
-summary::-webkit-details-marker{display:none}summary svg{width:34px;height:18px}summary span{font-weight:600}summary:hover span{text-decoration:underline}
-summary em{font-style:normal;font-size:14px;color:var(--soft);grid-column:2}
-@media(min-width:700px){summary{grid-template-columns:36px minmax(0,1fr) auto}summary em{grid-column:3}}
-.bd{padding:2px 0 22px 48px}.bd h4{font-size:15px;margin:14px 0 2px}
-blockquote{margin:0 0 8px;padding:12px 16px;background:light-dark(#f1f5d2,#222b12);border-radius:6px;font-size:15px;max-width:74ch}
-@media(max-width:699px){.bd{padding-left:0}}
+#explore{background:light-dark(#eef6fc,#0e1e33)}
+.tools{display:grid;grid-template-columns:minmax(0,2fr) repeat(2,minmax(0,1fr));gap:12px;margin-bottom:12px}
+.tools label{display:block;font-size:14px;font-weight:600;margin-bottom:4px}
+.tools input,.tools select{width:100%;font:16px Inter;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:46px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 18px}
+.chips button{font:500 15px Inter;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:9px 16px;min-height:44px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#count{color:var(--mute);margin:0 0 14px;font-size:15px}
+.grp{font-size:15px;color:var(--skyd);font-weight:600;margin:26px 0 10px}
+.grp:first-child{margin-top:0}
+details{background:var(--bg);border-radius:14px;margin-bottom:10px;border:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:58px minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 16px;min-height:56px}
+summary::-webkit-details-marker{display:none}
+summary .no{font-family:Outfit,Inter,sans-serif;font-size:20px;color:var(--mute)}
+summary .tt{font-weight:600}
+.pill{font-size:13px;font-weight:600;padding:5px 10px;border-radius:999px;white-space:nowrap}
+.pill.Υλοποιήθηκε{color:var(--ok);background:light-dark(#e2f4ea,#123326)}.pill.Μερικώς{color:var(--part);background:light-dark(#fdeedd,#3a2610)}.pill.Δεν{color:var(--no);background:light-dark(#fbe3e1,#3a1513)}
+.body{padding:0 16px 18px 88px;max-width:900px}
+.body h4{font-family:Outfit,Inter,sans-serif;font-size:16px;margin:16px 0 4px}
+.body p{margin:0}
+blockquote{margin:12px 0 0;padding:12px 14px;background:var(--card);border-left:4px solid var(--sky);border-radius:0 10px 10px 0;font-style:italic}
+.mini{height:8px;width:140px;border-radius:4px;background:var(--line);overflow:hidden;margin-top:6px}.mini span{display:block;height:100%;background:var(--part)}
+@media(max-width:700px){nav.top{position:static}html{scroll-padding-top:12px}.tools{grid-template-columns:minmax(0,1fr)}.body{padding-left:16px}summary{grid-template-columns:52px minmax(0,1fr);gap:8px 10px}summary .pill{grid-column:2;justify-self:start}}
 </style>
-<section class="band" id="all"><div class="in"><h2>Όλες οι ενέργειες</h2>
- <div class="tools">
-  <input id="q" type="search" placeholder="Αναζήτηση, π.χ. υποτροφίες" aria-label="Αναζήτηση">
-  <select id="fp" aria-label="Πυλώνας"><option value="">Όλοι οι πυλώνες</option></select>
-  <select id="fs" aria-label="Κατάσταση"><option value="">Όλες οι καταστάσεις</option><option>Υλοποιήθηκε</option><option>Μερικώς</option><option>Δεν ξεκίνησε</option></select>
- </div><div id="cnt" aria-live="polite">Φόρτωση ενεργειών…</div><div id="list"></div></div></section>
+<section class="band" id="explore"><div class="wrap">
+<h2>Οι 168 ενέργειες</h2>
+<p class="sub">Κάθε κάρτα ανοίγει και δείχνει το κείμενο του Σχεδίου, τι έγινε και την αξιολόγηση.</p>
+<div class="tools">
+<div><label for="q">Αναζήτηση</label><input id="q" type="search" placeholder="π.χ. φοιτητικές εστίες, Λάρνακα, έρευνα" autocomplete="off"></div>
+<div><label for="fp">Πυλώνας</label><select id="fp"><option value="">Όλοι οι πυλώνες</option></select></div>
+<div><label for="fo">Ταξινόμηση</label><select id="fo"><option value="p">Ανά πυλώνα</option><option value="n">Ανά αριθμό</option><option value="pc">Λιγότερο ολοκληρωμένες πρώτα</option></select></div>
+</div>
+<div class="chips" role="group" aria-label="Φίλτρο κατάστασης" id="chips">
+<button aria-pressed="true" data-s="">Όλες</button><button aria-pressed="false" data-s="Υλοποιήθηκε">Υλοποιήθηκαν</button><button aria-pressed="false" data-s="Μερικώς">Μερικώς</button><button aria-pressed="false" data-s="Δεν ξεκίνησε">Δεν ξεκίνησαν</button>
+</div>
+<p id="count" aria-live="polite"></p>
+<div id="list"></div>
+</div></section>
 
-<style>.end{background:#2c3b12;color:#f2f6dd}.end .in{display:grid;gap:26px 60px}.end h2{font-size:28px;margin-bottom:12px}@media(min-width:760px){.end .in{grid-template-columns:1fr 1fr}}</style>
-<footer class="band end"><div class="in">
- <div><h2>Πώς έγινε ο απολογισμός</h2><p>Για κάθε ενέργεια συγκρίθηκε το ακριβές κείμενο του Σχεδίου με τους ετήσιους απολογισμούς προτεραιοτήτων, τις Εκθέσεις Πεπραγμένων και τις αποφάσεις των Σωμάτων, έως τον Δεκέμβριο 2026.</p><p>Πολλές ενέργειες είναι συνεχείς. Για αυτές, «Υλοποιήθηκε» σημαίνει ότι ο μηχανισμός υπάρχει και λειτουργεί. «Μερικώς» σημαίνει ότι κάτι ουσιαστικό απομένει. Τα ποσοστά είναι εκτιμήσεις.</p></div>
- <div><h2>Το Σχέδιο</h2><p>Ο <a href="https://www.cut.ac.cy/digitalAssets/569/569720_100537500_100strategic_plan_2023_2030.pdf">Στρατηγικός Προγραμματισμός Ανάπτυξης 2023-2030</a> έχει 168 ενέργειες σε 32 στρατηγικούς στόχους και έξι πυλώνες.</p><p>Τεχνολογικό Πανεπιστήμιο Κύπρου. Τελευταία ενημέρωση: Δεκέμβριος 2026.</p></div>
-</div></footer>
+<style>
+#method .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px}
+#method p{margin:0 0 12px;max-width:65ch}
+footer{background:var(--ink);color:var(--bg);font-size:14px}
+footer p{margin:0}
+</style>
+<section class="band" id="method"><div class="wrap">
+<h2>Πώς έγινε ο απολογισμός</h2>
+<div class="cols">
+<div><p>Για κάθε ενέργεια συγκρίθηκε το ακριβές κείμενο του <a href="https://www.cut.ac.cy/digitalAssets/569/569720_100537500_100strategic_plan_2023_2030.pdf">Στρατηγικού Προγραμματισμού 2023-2030</a> με τους ετήσιους απολογισμούς προτεραιοτήτων, τις Εκθέσεις Πεπραγμένων και τις αποφάσεις των Σωμάτων, έως τον Δεκέμβριο 2026.</p></div>
+<div><p>Πολλές ενέργειες είναι συνεχείς. Για αυτές, «Υλοποιήθηκε» σημαίνει ότι ο μηχανισμός υπάρχει και λειτουργεί. «Μερικώς» σημαίνει ότι κάτι ουσιαστικό απομένει.</p><p>Τα ποσοστά είναι εκτιμήσεις. Ο συνολικός βαθμός είναι ο μέσος όρος όλων των ενεργειών.</p></div>
+</div>
+</div></section>
+<footer class="band"><div class="wrap"><p>Τεχνολογικό Πανεπιστήμιο Κύπρου · Γραφείο Πρύτανη · Απολογισμός Στρατηγικού Προγραμματισμού 2023-2030, Δεκέμβριος 2026</p></div></footer>
+
 <script>
 {
-const $=s=>document.querySelector(s),E=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-const N=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/ς/g,'σ');
-const Y='Υλοποιήθηκε',lp=(l,w)=>`M0 0Q${l*.38} ${-w} ${l} 0Q${l*.38} ${w} 0 0Z`;
-const leaf=(i,l,w)=>i.s===Y?`<path class="lf" d="${lp(l,w)}" fill="var(--leaf)"/>`:i.pc<15?`<path class="lf" d="${lp(l,w)}" fill="transparent" stroke="var(--leaf)" stroke-width="1.6"/>`:`<path class="lf" d="${lp(l,w)}" fill="var(--pale)"/><path d="${lp(l*i.pc/100,w*i.pc/100)}" fill="var(--leaf)"/>`;
-const stat=i=>i.s===Y?i.s:`${i.s}, ${+i.pc}%`;
-let D;
-const tree=()=>{const gs=Object.keys(D.goals),cx=500,cy=575,R=Math.PI/180,pt=(r,a)=>[cx+r*Math.cos(a*R),cy-r*Math.sin(a*R)],f=p=>p.map(v=>v.toFixed(1)).join(' ');
- let wood='',lv='',ol='',num='',a=203,gap=3;const st=(226-gap*5)/gs.length;
- D.pillars.forEach((P,x)=>{const g=gs.filter(k=>k[0]==x+1),a0=a,mid=a0-st*(g.length-1)/2-st/2,n=pt(118,mid);
-  wood+=`<path d="M500 690Q500 610 ${f(n)}" stroke-width="13"/>`;
-  g.forEach((k,j)=>{const an=a0-st*(j+.5),out=(gs.indexOf(k)%2)===1,r=out?305:178,it=D.items.filter(i=>i.g===k),L=out?38:28,step=out?25:21,m=Math.ceil(it.length/2),e=r+step*(m-.6);
-   wood+=`<path d="M${f(n)}Q${f(pt(r*.72,an+(mid-an)*.25))} ${f(pt(r,an))}L${f(pt(e,an))}" stroke-width="${out?3.4:2.8}"/>`;
-   it.forEach((i,c)=>{const last=c===it.length-1&&it.length%2,q=pt(r+step*(c>>1),an),t=last?0:(c%2?40:-40);lv+=`<g data-k="${E(i.k)}" transform="translate(${f(q)}) rotate(${(-an+t).toFixed(1)})">${leaf(i,L,L*.36)}</g>`});
-   if(it.every(i=>i.s===Y))ol+=`<ellipse cx="${pt(e+L+9,an)[0].toFixed(1)}" cy="${pt(e+L+9,an)[1].toFixed(1)}" rx="9" ry="7.5" transform="rotate(${-an} ${f(pt(e+L+9,an))})"/>`});
-  num+=`<g data-p="${x+1}" tabindex="0" role="button" aria-label="Πυλώνας ${x+1}: ${E(P)}" style="cursor:pointer"><circle cx="${n[0]}" cy="${n[1]}" r="21" fill="var(--olive)"/><text x="${n[0]}" y="${n[1]+9}" text-anchor="middle" fill="var(--on)" style="font:700 27px 'Advent Pro',sans-serif">${x+1}</text></g>`;
-  a-=st*g.length+gap});
- $('#tree').innerHTML=`<g fill="none" stroke="var(--wood)" stroke-linecap="round">${wood}</g><path d="M478 745Q492 690 484 640L500 600L517 640Q508 690 526 745Z" fill="var(--wood)"/>${lv}<g fill="var(--olive)">${ol}</g>${num}`};
-const draw=()=>{const q=N($('#q').value.trim()),p=$('#fp').value,s=$('#fs').value,r=D.items.filter(i=>(!p||i.p==p)&&(!s||i.s===s)&&(!q||N([i.k,i.t,i.ft,i.d,i.w,D.goals[i.g]].join(' ')).includes(q)));
- $('#cnt').textContent=r.length?`${r.length} ${r.length===1?'ενέργεια':'ενέργειες'}`:'Δεν βρέθηκε ενέργεια. Δοκιμάστε άλλη λέξη ή αλλάξτε τα φίλτρα.';let g='';
- $('#list').innerHTML=r.map(i=>`${i.g!==g?(g=i.g,`<h3>${E(i.g)} ${E(D.goals[i.g])}</h3>`):''}<details id="e${i.k.replace(/\./g,'-')}"><summary><svg viewBox="0 -9 34 18" aria-hidden="true">${leaf(i,33,11)}</svg><span>${E(i.k)} ${E(i.t)}</span><em>${E(stat(i))}</em></summary><div class="bd"><blockquote>«${E(i.ft)}»</blockquote><h4>Τι έγινε</h4><p>${E(i.d)}</p><h4>Αξιολόγηση</h4><p>${E(i.w)}</p></div></details>`).join('')};
-const open=k=>{const id='e'+k.replace(/\./g,'-');if(!document.getElementById(id)){$('#q').value=$('#fp').value=$('#fs').value='';draw()}const d=document.getElementById(id);if(d){d.open=true;d.scrollIntoView({block:'start'});d.firstElementChild.focus({preventScroll:true})}};
-const pil=p=>{$('#q').value='';$('#fs').value='';$('#fp').value=p;draw();$('#all').scrollIntoView()};
-fetch('data.json').then(r=>r.json()).then(d=>{D=d;tree();
- D.pillars.forEach((P,x)=>{$('#fp').add(new Option(`${x+1}. ${P}`,x+1))});
- $('#pil').innerHTML=D.pillars.map((P,x)=>{const i=D.items.filter(i=>i.p===x+1),c=s=>i.filter(j=>j.s===s).length,y=c(Y),m=c('Μερικώς'),z=c('Δεν ξεκίνησε');return`<button data-p="${x+1}"><b>${x+1}</b><h3>${E(P)}</h3><strong>${y} / ${i.length}</strong><span class="bar"><i style="width:${y/i.length*100}%"></i><u style="width:${m/i.length*100}%"></u></span><small>${y} υλοποιήθηκαν, ${m} μερικώς${z?`, ${z} δεν ξεκίν${z>1?'ησαν':'ησε'}`:''}</small></button>`}).join('');
- draw();const go=()=>{const m=location.hash.match(/^#e(\d-\d+-\d+)$/);if(m)open(m[1].replace(/-/g,'.'))};go();addEventListener('hashchange',go);
-}).catch(()=>{$('#cnt').textContent='Τα στοιχεία δεν φορτώθηκαν. Ανανεώστε τη σελίδα.'});
-$('#tree').addEventListener('click',e=>{const k=e.target.closest('[data-k]'),p=e.target.closest('[data-p]');if(k)open(k.dataset.k);else if(p)pil(p.dataset.p)});
-$('#tree').addEventListener('keydown',e=>{const p=e.target.closest('[data-p]');if(p&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pil(p.dataset.p)}});
-$('#tree').addEventListener('pointerover',e=>{const k=e.target.closest('[data-k]');if(k){const i=D.items.find(i=>i.k===k.dataset.k);$('#say').textContent=`${i.k} ${i.t}: ${stat(i)}`}});
-$('#pil').addEventListener('click',e=>{const b=e.target.closest('button');if(b)pil(b.dataset.p)});
-for(const s of['#q','#fp','#fs'])$(s).addEventListener('input',()=>D&&draw());
+const $=s=>document.querySelector(s);
+const hid=i=>'e'+i.k.replace(/\./g,'-');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ς/g,'σ');
+const cls=s=>s.startsWith('Δεν')?'Δεν':s;
+let D=null,st={q:'',p:'',s:'',o:'p'};
+const avg=a=>Math.round(a.reduce((x,i)=>x+i.pc,0)/a.length);
+function card(i){
+ const pcb=i.s==='Υλοποιήθηκε'?'':`<div class="mini" aria-hidden="true"><span style="width:${i.pc}%"></span></div>`;
+ return `<details id="${hid(i)}"><summary><span class="no">${esc(i.k)}</span><span class="tt">${esc(i.t)}${pcb}</span><span class="pill ${cls(i.s)}">${esc(i.s)}${i.s==='Υλοποιήθηκε'?'':' · ≈'+i.pc+'%'}</span></summary><div class="body">
+ ${i.ft?`<blockquote><strong>Από το Σχέδιο:</strong> «${esc(i.ft)}»</blockquote>`:''}
+ ${i.c?`<h4>Πλαίσιο</h4><p>${esc(i.c)}</p>`:''}
+ ${i.d?`<h4>Τι έγινε</h4><p>${esc(i.d)}</p>`:''}
+ ${i.w?`<h4>Αξιολόγηση</h4><p>${esc(i.w)}</p>`:''}
+ <p style="margin-top:12px;font-size:14px;color:var(--mute)">${esc(D.pillars[i.p].name)} · ${esc(i.q)}</p></div></details>`;
+}
+function render(){
+ const q=norm(st.q.trim());
+ let a=D.items.filter(i=>(!st.p||String(i.p)===st.p)&&(!st.s||i.s===st.s)&&(!q||norm([i.k||i.n,i.q,i.t,i.ft,i.d,i.w].join(' ')).includes(q)));
+ if(st.o==='n')a=[...a].sort((x,y)=>x.n-y.n);
+ if(st.o==='pc')a=[...a].sort((x,y)=>x.pc-y.pc||x.n-y.n);
+ $('#count').textContent=a.length===D.items.length?'Εμφανίζονται και οι 168 ενέργειες.':`${a.length===1?"Εμφανίζεται":"Εμφανίζονται"} ${a.length} από τις 168 ενέργειες.`;
+ let h='',last='';
+ a.forEach(i=>{const g=st.o==='p'?`Πυλώνας ${i.p+1}: ${D.pillars[i.p].name} · ${i.q}`:'';if(g&&g!==last){h+=`<p class="grp">${esc(g)}</p>`;last=g}h+=card(i)});
+ $('#list').innerHTML=h||'<p>Καμία ενέργεια δεν ταιριάζει με την αναζήτηση.</p>';
+}
+function open(n){st={q:'',p:'',s:'',o:st.o};$('#q').value='';$('#fp').value='';setChip('');render();const d=document.getElementById(hid(D.items.find(i=>i.n===n)));if(d){d.open=true;d.scrollIntoView({block:'start'});d.querySelector('summary').focus()}}
+function setChip(s){document.querySelectorAll('#chips button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.s===s)))}
+function init(){
+ $('#kpc').textContent='≈'+avg(D.items)+'%';[['#ky','Υλοποιήθηκε'],['#km','Μερικώς'],['#kz','Δεν ξεκίνησε']].forEach(([k,s])=>{const e=$(k);if(e)e.textContent=D.items.filter(i=>i.s===s).length});
+ $('#waf').innerHTML=[...D.items].sort((a,b)=>a.n-b.n).map(i=>`<button class="${cls(i.s)}" data-n="${i.n}" title="${esc(i.k)} ${esc(i.t)} (${esc(i.s)})" aria-label="Ενέργεια ${esc(i.k)}: ${esc(i.t)}, ${esc(i.s)}">${esc(i.k)}</button>`).join('');
+ $('#waf').addEventListener('click',e=>{const b=e.target.closest('button');if(b)open(+b.dataset.n)});
+ $('#pl').innerHTML=D.pillars.map((p,k)=>{const a=D.items.filter(i=>i.p===k),c=s=>a.filter(i=>i.s===s).length,w=s=>c(s)/a.length*100;
+  return `<button data-p="${k}" aria-label="Πυλώνας ${k+1}: ${esc(p.name)}, ${avg(a)}% υλοποίηση, ${a.length} ενέργειες"><span class="n">Πυλώνας ${k+1} · ${a.length} ενέργειες</span><h3>${esc(p.name)}</h3><span class="v">${avg(a)}%</span><div class="bar" aria-hidden="true"><span style="width:${w('Υλοποιήθηκε')}%;background:var(--ok)"></span><span style="width:${w('Μερικώς')}%;background:var(--part)"></span><span style="width:${w('Δεν ξεκίνησε')}%;background:var(--no)"></span></div><span class="n">${c('Υλοποιήθηκε')} υλοποιήθηκαν · ${c('Μερικώς')} μερικώς${c('Δεν ξεκίνησε')?` · ${c('Δεν ξεκίνησε')} δεν ξεκίνησαν`:''}</span></button>`}).join('');
+ $('#pl').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st.p=b.dataset.p;$('#fp').value=st.p;render();$('#explore').scrollIntoView()});
+ $('#fp').innerHTML+=D.pillars.map((p,k)=>`<option value="${k}">${k+1}. ${esc(p.name)}</option>`).join('');
+ $('#q').addEventListener('input',e=>{st.q=e.target.value;render()});
+ $('#fp').addEventListener('change',e=>{st.p=e.target.value;render()});
+ $('#fo').addEventListener('change',e=>{st.o=e.target.value;render()});
+ $('#chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st.s=b.dataset.s;setChip(st.s);render()});
+ render();
+ const go=()=>{const i=D.items.find(i=>'#'+hid(i)===location.hash);if(i)open(i.n)};go();addEventListener('hashchange',go);
+}
+fetch('data.json').then(r=>r.json()).then(d=>{D=d;d.pillars=d.pillars.map(x=>x.name?x:{name:x});d.items.forEach((i,k)=>{i.n=k+1;i.p-=1;i.q=i.g+' '+d.goals[i.g]});init()}).catch(()=>{$('#list').textContent='Τα στοιχεία δεν φορτώθηκαν. Ανανεώστε τη σελίδα.'});
 }
 </script>
 </body>
