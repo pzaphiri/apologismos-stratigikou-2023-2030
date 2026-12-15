@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Απολογισμός Σχεδίου 2023-2030</title>
+<meta name="claude:search" content="Δημόσιος απολογισμός του Στρατηγικού Προγραμματισμού Ανάπτυξης 2023-2030 του Τεχνολογικού Πανεπιστημίου Κύπρου. Μια ελιά με 168 φύλλα δείχνει την κατάσταση κάθε ενέργειας σε έξι πυλώνες. Ο επισκέπτης αναζητά, φιλτράρει και διαβάζει τι έγινε. Strategic plan progress report, accountability website.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Advent+Pro:wght@600;700&family=Open+Sans:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#151a0c);--ink:light-dark(#1d2610,#eef2dc);--soft:light-dark(#56603f,#b5bf98);--line:light-dark(#d5dcb8,#3a4524);--field:light-dark(#dbe566,#26310f);--leaf:light-dark(#2f4a12,#cfe05a);--pale:light-dark(#a9b93c,#55682a);--wood:light-dark(#5b5a3a,#8c8a64);--olive:light-dark(#6a2c91,#d39bf2);--on:light-dark(#fff,#1b2310)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Open Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(34px,5vw,68px) max(5vw,16px)}.in{max-width:1200px;margin:auto}
+h1,h2,h3{font-family:"Advent Pro","Open Sans",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,42px)}p{margin:0 0 12px;max-width:68ch}
+a{color:inherit}:focus-visible{outline:3px solid var(--olive);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{background:var(--field);padding-block:clamp(26px,3vw,44px) 0}
+.hero .in{display:grid;gap:10px 40px}
+.hero small{font-size:16px;font-weight:600}
+.hero h1{font-size:clamp(34px,4.6vw,52px);margin:12px 0 16px}
+.hero p{font-size:17px}
+.key{display:grid;gap:7px;font-size:15px;margin-top:18px}.key span{display:flex;gap:10px;align-items:center}.key svg{width:34px;height:18px;flex:none}
+#tree{display:block;width:100%;height:auto}
+#tree g[data-k]{cursor:pointer}
+#tree g[data-k]:hover .lf,#tree g[data-k]:focus .lf{fill:var(--olive)}#tree g:focus{outline:none}
+.say{min-height:52px;font-weight:600;font-size:15px;line-height:1.4;margin:14px 0 0}
+@media(max-width:899px){.say{display:none}}
+@media(min-width:900px){.hero .in{grid-template-columns:minmax(0,5fr) minmax(0,8fr);align-items:center}}
+</style>
+<header class="band hero"><div class="in">
+ <div>
+  <small>Τεχνολογικό Πανεπιστήμιο Κύπρου</small>
+  <h1>92 από τις 168 ενέργειες του Σχεδίου 2023‑2030 έχουν υλοποιηθεί</h1>
+  <p>Κάθε φύλλο της ελιάς είναι μια ενέργεια του Στρατηγικού Προγραμματισμού Ανάπτυξης. Πατήστε ένα φύλλο για να δείτε τι έγινε ή έναν αριθμό για ολόκληρο τον πυλώνα.</p>
+  <div class="key">
+   <span><svg viewBox="0 0 34 18"><path d="M1 9Q13 -3 33 9Q13 21 1 9Z" fill="var(--leaf)"/></svg>Υλοποιήθηκε (92)</span>
+   <span><svg viewBox="0 0 34 18"><path d="M1 9Q13 -3 33 9Q13 21 1 9Z" fill="var(--pale)"/><path d="M1 9Q8 2 20 9Q8 16 1 9Z" fill="var(--leaf)"/></svg>Μερικώς, ανάλογα με την πρόοδο (72)</span>
+   <span><svg viewBox="0 0 34 18"><path d="M2 9Q13 -2 32 9Q13 20 2 9Z" fill="none" stroke="var(--leaf)" stroke-width="1.5"/></svg>Δεν ξεκίνησε (4)</span>
+   <span><svg viewBox="0 0 34 18"><ellipse cx="17" cy="9" rx="9" ry="7" fill="var(--olive)"/></svg>Στρατηγικός στόχος με όλες τις ενέργειες υλοποιημένες</span>
+  </div>
+  <p class="say" id="say" aria-live="polite"></p>
+ </div>
+ <svg id="tree" viewBox="28 72 944 672" role="group" aria-label="Ελιά με τις 168 ενέργειες ανά πυλώνα"></svg>
+</div></header>
+
+<style>
+.pil{margin-top:26px}
+.pil button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:8px 14px;align-items:center;padding:16px 0;border-top:1px solid var(--line)}
+.pil button:focus-visible{outline:3px solid var(--olive)}
+.pil b{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--olive);color:var(--on);font:700 22px "Advent Pro",sans-serif}
+.pil h3{font-size:22px}.pil button:hover h3{text-decoration:underline}
+.pil strong{font:700 24px "Advent Pro",sans-serif;white-space:nowrap}
+.bar{grid-column:2/-1;display:flex;height:14px;border-radius:7px;overflow:hidden;border:1.5px solid var(--leaf)}.bar i{background:var(--leaf)}.bar u{background:var(--pale)}
+.pil small{grid-column:2/-1;font-size:14px;color:var(--soft)}
+</style>
+<section class="band"><div class="in"><h2>Οι έξι πυλώνες</h2><div class="pil" id="pil"></div></div></section>
+
+<style>
+.facts{background:var(--field)}
+.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:30px 40px;margin-top:28px}
+.fg p{margin:0}.fg b{display:block;font:700 clamp(36px,4vw,48px)/1 "Advent Pro",sans-serif;margin-bottom:8px}
+</style>
+<section class="band facts"><div class="in"><h2>Τι άλλαξε από την αρχή του Σχεδίου</h2><div class="fg">
+ <p><b>€125 εκατ.</b>δανειακές συμφωνίες με την Ευρωπαϊκή Τράπεζα Επενδύσεων, τον Σεπτέμβριο 2024</p>
+ <p><b>€16,2 εκατ.</b>ευρωπαϊκή επιχορήγηση από τον Μηχανισμό Δίκαιης Μετάβασης, τον Νοέμβριο 2026</p>
+ <p><b>301-400</b>θέση στο THE Impact 2026, από 601-800 έναν χρόνο πριν</p>
+ <p><b>2 νόμοι</b>που άνοιξαν τα ξενόγλωσσα προγράμματα (2025) και τους τεχνοβλαστούς (2026)</p>
+ <p><b>54 δράσεις</b>στο νέο σχέδιο για τους ερευνητές, μετά την ευρωπαϊκή επαναπιστοποίηση HRS4R</p>
+ <p><b>Νέα Σχολή</b>Θαλάσσιων Επιστημών, Τεχνολογίας και Βιώσιμης Ανάπτυξης στη Λάρνακα</p>
+</div></div></section>
+
+<style>
+.tools{display:grid;gap:12px;margin:24px 0 10px}
+.tools input,.tools select{width:100%;min-height:46px;font:16px "Open Sans",sans-serif;padding:8px 14px;border:1.5px solid var(--soft);border-radius:6px;background:var(--bg);color:var(--ink)}
+@media(min-width:760px){.tools{grid-template-columns:2fr 2fr 1fr}}
+#cnt{color:var(--soft);font-size:15px}
+#list h3{font-size:24px;margin:34px 0 10px}
+details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{display:grid;grid-template-columns:36px minmax(0,1fr);gap:4px 12px;align-items:center;padding:13px 0;cursor:pointer;list-style:none;min-height:44px}
+summary::-webkit-details-marker{display:none}summary svg{width:34px;height:18px}summary span{font-weight:600}summary:hover span{text-decoration:underline}
+summary em{font-style:normal;font-size:14px;color:var(--soft);grid-column:2}
+@media(min-width:700px){summary{grid-template-columns:36px minmax(0,1fr) auto}summary em{grid-column:3}}
+.bd{padding:2px 0 22px 48px}.bd h4{font-size:15px;margin:14px 0 2px}
+blockquote{margin:0 0 8px;padding:12px 16px;background:light-dark(#f1f5d2,#222b12);border-radius:6px;font-size:15px;max-width:74ch}
+@media(max-width:699px){.bd{padding-left:0}}
+</style>
+<section class="band" id="all"><div class="in"><h2>Όλες οι ενέργειες</h2>
+ <div class="tools">
+  <input id="q" type="search" placeholder="Αναζήτηση, π.χ. υποτροφίες" aria-label="Αναζήτηση">
+  <select id="fp" aria-label="Πυλώνας"><option value="">Όλοι οι πυλώνες</option></select>
+  <select id="fs" aria-label="Κατάσταση"><option value="">Όλες οι καταστάσεις</option><option>Υλοποιήθηκε</option><option>Μερικώς</option><option>Δεν ξεκίνησε</option></select>
+ </div><div id="cnt" aria-live="polite">Φόρτωση ενεργειών…</div><div id="list"></div></div></section>
+
+<style>.end{background:#2c3b12;color:#f2f6dd}.end .in{display:grid;gap:26px 60px}.end h2{font-size:28px;margin-bottom:12px}@media(min-width:760px){.end .in{grid-template-columns:1fr 1fr}}</style>
+<footer class="band end"><div class="in">
+ <div><h2>Πώς έγινε ο απολογισμός</h2><p>Για κάθε ενέργεια συγκρίθηκε το ακριβές κείμενο του Σχεδίου με τους ετήσιους απολογισμούς προτεραιοτήτων, τις Εκθέσεις Πεπραγμένων και τις αποφάσεις των Σωμάτων, έως τον Δεκέμβριο 2026.</p><p>Πολλές ενέργειες είναι συνεχείς. Για αυτές, «Υλοποιήθηκε» σημαίνει ότι ο μηχανισμός υπάρχει και λειτουργεί. «Μερικώς» σημαίνει ότι κάτι ουσιαστικό απομένει. Τα ποσοστά είναι εκτιμήσεις.</p></div>
+ <div><h2>Το Σχέδιο</h2><p>Ο <a href="https://www.cut.ac.cy/digitalAssets/569/569720_100537500_100strategic_plan_2023_2030.pdf">Στρατηγικός Προγραμματισμός Ανάπτυξης 2023-2030</a> έχει 168 ενέργειες σε 32 στρατηγικούς στόχους και έξι πυλώνες.</p><p>Τεχνολογικό Πανεπιστήμιο Κύπρου. Τελευταία ενημέρωση: Δεκέμβριος 2026.</p></div>
+</div></footer>
+<script>
+{
+const $=s=>document.querySelector(s),E=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const N=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/ς/g,'σ');
+const Y='Υλοποιήθηκε',lp=(l,w)=>`M0 0Q${l*.38} ${-w} ${l} 0Q${l*.38} ${w} 0 0Z`;
+const leaf=(i,l,w)=>i.s===Y?`<path class="lf" d="${lp(l,w)}" fill="var(--leaf)"/>`:i.pc<15?`<path class="lf" d="${lp(l,w)}" fill="transparent" stroke="var(--leaf)" stroke-width="1.6"/>`:`<path class="lf" d="${lp(l,w)}" fill="var(--pale)"/><path d="${lp(l*i.pc/100,w*i.pc/100)}" fill="var(--leaf)"/>`;
+const stat=i=>i.s===Y?i.s:`${i.s}, ${+i.pc}%`;
+let D;
+const tree=()=>{const gs=Object.keys(D.goals),cx=500,cy=575,R=Math.PI/180,pt=(r,a)=>[cx+r*Math.cos(a*R),cy-r*Math.sin(a*R)],f=p=>p.map(v=>v.toFixed(1)).join(' ');
+ let wood='',lv='',ol='',num='',a=203,gap=3;const st=(226-gap*5)/gs.length;
+ D.pillars.forEach((P,x)=>{const g=gs.filter(k=>k[0]==x+1),a0=a,mid=a0-st*(g.length-1)/2-st/2,n=pt(118,mid);
+  wood+=`<path d="M500 690Q500 610 ${f(n)}" stroke-width="13"/>`;
+  g.forEach((k,j)=>{const an=a0-st*(j+.5),out=(gs.indexOf(k)%2)===1,r=out?305:178,it=D.items.filter(i=>i.g===k),L=out?38:28,step=out?25:21,m=Math.ceil(it.length/2),e=r+step*(m-.6);
+   wood+=`<path d="M${f(n)}Q${f(pt(r*.72,an+(mid-an)*.25))} ${f(pt(r,an))}L${f(pt(e,an))}" stroke-width="${out?3.4:2.8}"/>`;
+   it.forEach((i,c)=>{const last=c===it.length-1&&it.length%2,q=pt(r+step*(c>>1),an),t=last?0:(c%2?40:-40);lv+=`<g data-k="${E(i.k)}" transform="translate(${f(q)}) rotate(${(-an+t).toFixed(1)})">${leaf(i,L,L*.36)}</g>`});
+   if(it.every(i=>i.s===Y))ol+=`<ellipse cx="${pt(e+L+9,an)[0].toFixed(1)}" cy="${pt(e+L+9,an)[1].toFixed(1)}" rx="9" ry="7.5" transform="rotate(${-an} ${f(pt(e+L+9,an))})"/>`});
+  num+=`<g data-p="${x+1}" tabindex="0" role="button" aria-label="Πυλώνας ${x+1}: ${E(P)}" style="cursor:pointer"><circle cx="${n[0]}" cy="${n[1]}" r="21" fill="var(--olive)"/><text x="${n[0]}" y="${n[1]+9}" text-anchor="middle" fill="var(--on)" style="font:700 27px 'Advent Pro',sans-serif">${x+1}</text></g>`;
+  a-=st*g.length+gap});
+ $('#tree').innerHTML=`<g fill="none" stroke="var(--wood)" stroke-linecap="round">${wood}</g><path d="M478 745Q492 690 484 640L500 600L517 640Q508 690 526 745Z" fill="var(--wood)"/>${lv}<g fill="var(--olive)">${ol}</g>${num}`};
+const draw=()=>{const q=N($('#q').value.trim()),p=$('#fp').value,s=$('#fs').value,r=D.items.filter(i=>(!p||i.p==p)&&(!s||i.s===s)&&(!q||N([i.k,i.t,i.ft,i.d,i.w,D.goals[i.g]].join(' ')).includes(q)));
+ $('#cnt').textContent=r.length?`${r.length} ${r.length===1?'ενέργεια':'ενέργειες'}`:'Δεν βρέθηκε ενέργεια. Δοκιμάστε άλλη λέξη ή αλλάξτε τα φίλτρα.';let g='';
+ $('#list').innerHTML=r.map(i=>`${i.g!==g?(g=i.g,`<h3>${E(i.g)} ${E(D.goals[i.g])}</h3>`):''}<details id="e${i.k.replace(/\./g,'-')}"><summary><svg viewBox="0 -9 34 18" aria-hidden="true">${leaf(i,33,11)}</svg><span>${E(i.k)} ${E(i.t)}</span><em>${E(stat(i))}</em></summary><div class="bd"><blockquote>«${E(i.ft)}»</blockquote><h4>Τι έγινε</h4><p>${E(i.d)}</p><h4>Αξιολόγηση</h4><p>${E(i.w)}</p></div></details>`).join('')};
+const open=k=>{const id='e'+k.replace(/\./g,'-');if(!document.getElementById(id)){$('#q').value=$('#fp').value=$('#fs').value='';draw()}const d=document.getElementById(id);if(d){d.open=true;d.scrollIntoView({block:'start'});d.firstElementChild.focus({preventScroll:true})}};
+const pil=p=>{$('#q').value='';$('#fs').value='';$('#fp').value=p;draw();$('#all').scrollIntoView()};
+fetch('data.json').then(r=>r.json()).then(d=>{D=d;tree();
+ D.pillars.forEach((P,x)=>{$('#fp').add(new Option(`${x+1}. ${P}`,x+1))});
+ $('#pil').innerHTML=D.pillars.map((P,x)=>{const i=D.items.filter(i=>i.p===x+1),c=s=>i.filter(j=>j.s===s).length,y=c(Y),m=c('Μερικώς'),z=c('Δεν ξεκίνησε');return`<button data-p="${x+1}"><b>${x+1}</b><h3>${E(P)}</h3><strong>${y} / ${i.length}</strong><span class="bar"><i style="width:${y/i.length*100}%"></i><u style="width:${m/i.length*100}%"></u></span><small>${y} υλοποιήθηκαν, ${m} μερικώς${z?`, ${z} δεν ξεκίν${z>1?'ησαν':'ησε'}`:''}</small></button>`}).join('');
+ draw();const go=()=>{const m=location.hash.match(/^#e(\d-\d+-\d+)$/);if(m)open(m[1].replace(/-/g,'.'))};go();addEventListener('hashchange',go);
+}).catch(()=>{$('#cnt').textContent='Τα στοιχεία δεν φορτώθηκαν. Ανανεώστε τη σελίδα.'});
+$('#tree').addEventListener('click',e=>{const k=e.target.closest('[data-k]'),p=e.target.closest('[data-p]');if(k)open(k.dataset.k);else if(p)pil(p.dataset.p)});
+$('#tree').addEventListener('keydown',e=>{const p=e.target.closest('[data-p]');if(p&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pil(p.dataset.p)}});
+$('#tree').addEventListener('pointerover',e=>{const k=e.target.closest('[data-k]');if(k){const i=D.items.find(i=>i.k===k.dataset.k);$('#say').textContent=`${i.k} ${i.t}: ${stat(i)}`}});
+$('#pil').addEventListener('click',e=>{const b=e.target.closest('button');if(b)pil(b.dataset.p)});
+for(const s of['#q','#fp','#fs'])$(s).addEventListener('input',()=>D&&draw());
+}
+</script>
+</body>
+</html>
