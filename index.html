@@ -162,7 +162,7 @@ function xb(x){return x.map(([k,v])=>k==='l'?`<ul>${v.map(t=>`<li>${esc(t)}</li>
 function card(i){
  const pcb=i.s==='Υλοποιήθηκε'?'':`<div class="mini" aria-hidden="true"><span style="width:${i.pc}%"></span></div>`;
  return `<details id="${hid(i)}"><summary><span class="no">${esc(i.k)}</span><span class="tt">${esc(i.t)}${pcb}</span><span class="pill ${cls(i.s)}">${esc(i.s)}${i.s==='Υλοποιήθηκε'?'':' · ≈'+i.pc+'%'}</span></summary><div class="body">
- ${i.ft?`<blockquote><strong>Από το Σχέδιο:</strong> «${esc(i.ft)}»</blockquote>`:''}
+ ${i.ft&&i.ft!==i.t?`<blockquote><strong>Από το Σχέδιο:</strong> «${esc(i.ft)}»</blockquote>`:''}
  ${!i.x&&i.c?`<h4>Πλαίσιο</h4><p>${esc(i.c)}</p>`:''}
  ${!i.x&&i.d?`<h4>Τι έγινε</h4><p>${esc(i.d)}</p>`:''}
  ${i.x?xb(i.x):''}
