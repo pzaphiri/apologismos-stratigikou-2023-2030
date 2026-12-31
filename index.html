@@ -109,6 +109,9 @@ summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:58px m
 summary::-webkit-details-marker{display:none}
 summary .no{font-family:Manrope,Inter,sans-serif;font-size:20px;color:var(--mute)}
 summary .tt{font-weight:600}
+summary .cl{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}details[open]>summary .cl{display:block}
+@media print{summary .cl{display:block}}
+.part{display:block;font-weight:400;font-size:15px;color:var(--mute);margin-top:4px}
 .pill{font-size:13px;font-weight:600;padding:5px 10px;border-radius:999px;white-space:nowrap}
 .pill.Υλοποιήθηκε{color:var(--ok);background:light-dark(#e2f4ea,#123326)}.pill.pe{color:var(--pe);background:light-dark(#fbf0d9,#38290c)}.pill.on{color:var(--on);background:light-dark(#ece8fb,#241d45)}
 .body{padding:0 16px 18px 88px;max-width:900px}
@@ -168,7 +171,7 @@ const avg=a=>Math.round(a.reduce((x,i)=>x+(Number(i.pc)||0),0)/a.length);
 function xb(x){return x.map(([k,v])=>k==='l'?`<ul>${v.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:k==='h'?`<h4>${esc(v)}</h4>`:k==='h2'?`<h4 class="xh">${esc(v)}</h4>`:k==='s'?`<p class="src">${esc(v)}</p>`:`<p>${esc(v)}</p>`).join('')}
 function card(i){
  const pcb=i.s==='Υλοποιήθηκε'?'':`<div class="mini" aria-hidden="true"><span style="width:${i.pc}%;background:var(--${bc(i)})"></span></div>`;
- return `<details id="${hid(i)}"><summary><span class="no">${esc(i.k)}</span><span class="tt">${esc(i.t)}${pcb}</span><span class="pill ${bc(i)}">${esc(pct(i))}</span></summary><div class="body">
+ return `<details id="${hid(i)}"><summary><span class="no">${esc(i.k)}</span><span class="tt"><span class="cl">${esc(i.t)}</span>${pcb}</span><span class="pill ${bc(i)}">${esc(pct(i))}</span></summary><div class="body">
  ${i.ft&&i.ft!==i.t?`<blockquote><strong>Από το Σχέδιο:</strong> «${esc(i.ft)}»</blockquote>`:''}
  ${!i.x&&i.c?`<h4>Πλαίσιο</h4><p>${esc(i.c)}</p>`:''}
  ${!i.x&&i.d?`<h4>Τι έγινε</h4><p>${esc(i.d)}</p>`:''}
