@@ -143,7 +143,7 @@ blockquote{margin:12px 0 0;padding:12px 14px;background:var(--card);border-left:
 <section class="band" id="method"><div class="wrap">
 <h2>Πώς έγινε ο απολογισμός</h2>
 <div class="cols">
-<div><p>Για κάθε ενέργεια συγκρίθηκε το ακριβές κείμενο του <a href="https://www.cut.ac.cy/digitalAssets/569/569720_100537500_100strategic_plan_2023_2030.pdf">Στρατηγικού Προγραμματισμού 2023-2030</a> με τους ετήσιους απολογισμούς προτεραιοτήτων, τις Εκθέσεις Πεπραγμένων και τις αποφάσεις των Σωμάτων, έως τον Δεκέμβριο 2026.</p></div>
+<div><p>Για κάθε ενέργεια συγκρίθηκε το ακριβές κείμενο του <a href="https://www.cut.ac.cy/digitalAssets/569/569720_100537500_100strategic_plan_2023_2030.pdf">Στρατηγικού Προγραμματισμού 2023-2030</a> με τους ετήσιους απολογισμούς προτεραιοτήτων, τις Εκθέσεις Πεπραγμένων και τις αποφάσεις των Σωμάτων, έως <span id="eos">την 1η Ιανουαρίου 2027</span>.</p></div>
 <div><p>Πολλές ενέργειες είναι συνεχείς. Για αυτές, «Υλοποιήθηκε» σημαίνει ότι ο μηχανισμός υπάρχει και λειτουργεί. Όπου κάτι ουσιαστικό απομένει, η ενέργεια μπαίνει σε μία από δύο κατηγορίες. «Μακροπρόθεσμη» είναι όσες ενέργειες έχουν ήδη αρχίσει, αλλά δεν αναμένεται να ολοκληρωθούν έως το τέλος του 2027 και θα συνεχιστούν μετά. «Εκκρεμεί» είναι όλες οι υπόλοιπες. Δίπλα στον τίτλο της φαίνεται το ακριβές ποσοστό.</p><p>Τα ποσοστά είναι εκτιμήσεις. Ο συνολικός βαθμός είναι ο μέσος όρος όλων των ενεργειών.</p></div>
 </div>
 </div></section>
@@ -206,7 +206,11 @@ function init(){
  render();
  const go=()=>{const i=D.items.find(i=>'#'+hid(i)===location.hash);if(i)open(i.n)};go();addEventListener('hashchange',go);
 }
-fetch('data.json').then(r=>r.json()).then(d=>{D=d;d.pillars=d.pillars.map(x=>x.name?x:{name:x});d.items.forEach((i,k)=>{i.n=k+1;i.p-=1;i.q=i.g+' '+d.goals[i.g]});init()}).catch(()=>{$('#list').textContent='Τα στοιχεία δεν φορτώθηκαν. Ανανεώστε τη σελίδα.'});
+// «έως …»: η ημερομηνία τελευταίας δημοσίευσης (Last-Modified), σε ώρα Κύπρου. Εκτός zaphiris.org μένει η ημερομηνία του κειμένου.
+const eos=h=>{const t=Date.parse(h);if(!t||!/(^|\.)(github\.io|zaphiris\.org)$|^127\.0\.0\.1$/.test(location.hostname))return;
+ const s=new Intl.DateTimeFormat('el',{day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Nicosia'}).format(t);
+ $('#eos').textContent=/^1\s/.test(s)?'την 1η'+s.slice(1):'τις '+s};
+fetch('data.json').then(r=>{eos(r.headers.get('last-modified'));return r.json()}).then(d=>{D=d;d.pillars=d.pillars.map(x=>x.name?x:{name:x});d.items.forEach((i,k)=>{i.n=k+1;i.p-=1;i.q=i.g+' '+d.goals[i.g]});init()}).catch(()=>{$('#list').textContent='Τα στοιχεία δεν φορτώθηκαν. Ανανεώστε τη σελίδα.'});
 }
 </script>
 </body>
