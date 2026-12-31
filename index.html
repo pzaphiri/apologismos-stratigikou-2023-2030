@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1726);--ink:light-dark(#10223a,#e8f0f8);--mute:light-dark(#4a5b70,#a9b8c9);--sky:#4fb3e8;--skyd:light-dark(#1f6f9e,#7cc8f0);--band:light-dark(#4fb3e8,#123a5a);--bandink:light-dark(#0b1a2c,#ffffff);--or:#ff7a1a;--orink:light-dark(#b34d00,#ffa35c);--line:light-dark(#d7e3ee,#22374f);--card:light-dark(#f4f9fd,#10213a);--ok:light-dark(#1e7a46,#5fd193);--part:light-dark(#b35c00,#ffaa55);--b1:light-dark(#b3371b,#ff8f70);--b2:light-dark(#8a6d00,#f0c53d)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1726);--ink:light-dark(#10223a,#e8f0f8);--mute:light-dark(#4a5b70,#a9b8c9);--sky:#4fb3e8;--skyd:light-dark(#1f6f9e,#7cc8f0);--band:light-dark(#4fb3e8,#123a5a);--bandink:light-dark(#0b1a2c,#ffffff);--or:#ff7a1a;--orink:light-dark(#b34d00,#ffa35c);--line:light-dark(#d7e3ee,#22374f);--card:light-dark(#f4f9fd,#10213a);--ok:light-dark(#1e7a46,#5fd193);--part:light-dark(#b35c00,#ffaa55);--b1:light-dark(#b3371b,#ff8f70);--b2:light-dark(#8a6d00,#f0c53d);--on:light-dark(#5a45b0,#b7a8ff)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
@@ -44,14 +44,14 @@ nav.top a:hover{color:var(--skyd)}
 .hero h1{font-size:clamp(32px,4.6vw,52px);margin-bottom:16px}
 .hero p.lead{font-size:17px;max-width:60ch;margin:0 0 22px}
 .hero p.lead a{color:inherit;font-weight:600;text-underline-offset:3px}
-.big{display:flex;gap:clamp(16px,3vw,36px);flex-wrap:wrap}
+.big{display:flex;gap:16px clamp(14px,2vw,24px);flex-wrap:wrap}
 .big div{font-size:15px}.big strong{display:block;font-family:Manrope,Inter,sans-serif;font-size:clamp(34px,4vw,48px);line-height:1}
 .big .pc strong{color:light-dark(#0b1a2c,#ffd2b0)}
 .waf{background:light-dark(#ffffff,#0b1726);border-radius:18px;padding:clamp(14px,2vw,24px);box-shadow:0 18px 40px -20px rgba(0,0,0,.45)}
 .waf h2{font-size:18px;color:var(--ink);margin-bottom:12px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(31px,1fr));gap:4px}
 .grid button{aspect-ratio:1;border:0;border-radius:6px;font:600 10px Inter;letter-spacing:-.2px;color:#fff;cursor:pointer;padding:0;min-height:30px}
-.grid button.Υλοποιήθηκε{background:var(--ok)}.grid button.b1{background:var(--b1)}.grid button.b2{background:var(--b2)}
+.grid button.Υλοποιήθηκε{background:var(--ok)}.grid button.b1{background:var(--b1)}.grid button.b2{background:var(--b2)}.grid button.on{background:var(--on)}
 :root .grid button{color:light-dark(#fff,#0b1726)}
 .leg{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px;font-size:14px;color:var(--ink)}
 .leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
@@ -71,7 +71,7 @@ nav.top a:hover{color:var(--skyd)}
 <figure class="waf" style="margin:0">
 <h2>Οι 168 ενέργειες με μια ματιά</h2>
 <div class="grid" id="waf" aria-label="Ψηφιδωτό των 168 ενεργειών· επιλέξτε μία για λεπτομέρειες"></div>
-<figcaption class="leg"><span><i style="background:var(--ok)"></i>Υλοποιήθηκε</span><span><i style="background:var(--b1)"></i>&lt;60%</span><span><i style="background:var(--b2)"></i>&gt;60%</span></figcaption>
+<figcaption class="leg"><span><i style="background:var(--ok)"></i>Υλοποιήθηκε</span><span><i style="background:var(--b1)"></i>&lt;60%</span><span><i style="background:var(--b2)"></i>&gt;60%</span><span><i style="background:var(--on)"></i>Σε εξέλιξη</span></figcaption>
 </figure>
 </div></header>
 
@@ -110,7 +110,7 @@ summary::-webkit-details-marker{display:none}
 summary .no{font-family:Manrope,Inter,sans-serif;font-size:20px;color:var(--mute)}
 summary .tt{font-weight:600}
 .pill{font-size:13px;font-weight:600;padding:5px 10px;border-radius:999px;white-space:nowrap}
-.pill.Υλοποιήθηκε{color:var(--ok);background:light-dark(#e2f4ea,#123326)}.pill.b1{color:var(--b1);background:light-dark(#fdeae0,#3d1f10)}.pill.b2{color:var(--b2);background:light-dark(#fbf0d9,#38290c)}
+.pill.Υλοποιήθηκε{color:var(--ok);background:light-dark(#e2f4ea,#123326)}.pill.b1{color:var(--b1);background:light-dark(#fdeae0,#3d1f10)}.pill.b2{color:var(--b2);background:light-dark(#fbf0d9,#38290c)}.pill.on{color:var(--on);background:light-dark(#ece8fb,#241d45)}
 .body{padding:0 16px 18px 88px;max-width:900px}
 .body h4{font-family:Manrope,Inter,sans-serif;font-size:16px;margin:16px 0 4px}
 .body p{margin:0}
@@ -143,7 +143,7 @@ footer p{margin:0}
 <h2>Πώς έγινε ο απολογισμός</h2>
 <div class="cols">
 <div><p>Για κάθε ενέργεια συγκρίθηκε το ακριβές κείμενο του <a href="https://www.cut.ac.cy/digitalAssets/569/569720_100537500_100strategic_plan_2023_2030.pdf">Στρατηγικού Προγραμματισμού 2023-2030</a> με τους ετήσιους απολογισμούς προτεραιοτήτων, τις Εκθέσεις Πεπραγμένων και τις αποφάσεις των Σωμάτων, έως τον Δεκέμβριο 2026.</p></div>
-<div><p>Πολλές ενέργειες είναι συνεχείς. Για αυτές, «Υλοποιήθηκε» σημαίνει ότι ο μηχανισμός υπάρχει και λειτουργεί. Όπου κάτι ουσιαστικό απομένει, η ενέργεια μπαίνει σε μία από δύο κατηγορίες, με βάση το ποσοστό υλοποίησής της: &lt;60% ή &gt;60%. Δίπλα στον τίτλο της φαίνεται το ακριβές ποσοστό. Στην κατηγορία &gt;60% μπαίνουν και όσες βρίσκονται ακριβώς στο 60%.</p><p>Τα ποσοστά είναι εκτιμήσεις. Ο συνολικός βαθμός είναι ο μέσος όρος όλων των ενεργειών.</p></div>
+<div><p>Πολλές ενέργειες είναι συνεχείς. Για αυτές, «Υλοποιήθηκε» σημαίνει ότι ο μηχανισμός υπάρχει και λειτουργεί. Όπου κάτι ουσιαστικό απομένει, η ενέργεια μπαίνει σε μία από τρεις κατηγορίες. «Σε εξέλιξη» είναι όσες ενέργειες δεν αναμένεται να ολοκληρωθούν έως το τέλος του 2027, γιατί εξαρτώνται από άλλους φορείς ή είναι πολυετή έργα. Οι υπόλοιπες χωρίζονται με βάση το ποσοστό υλοποίησής τους: &lt;60% ή &gt;60%. Δίπλα στον τίτλο της φαίνεται το ακριβές ποσοστό. Στην κατηγορία &gt;60% μπαίνουν και όσες βρίσκονται ακριβώς στο 60%.</p><p>Τα ποσοστά είναι εκτιμήσεις. Ο συνολικός βαθμός είναι ο μέσος όρος όλων των ενεργειών.</p></div>
 </div>
 </div></section>
 <footer class="band"><div class="wrap"><p>Τεχνολογικό Πανεπιστήμιο Κύπρου · Γραφείο Πρύτανη · Απολογισμός Στρατηγικού Προγραμματισμού 2023-2030, Δεκέμβριος 2026</p></div></footer>
@@ -154,14 +154,14 @@ const $=s=>document.querySelector(s);
 const hid=i=>'e'+i.k.replace(/\./g,'-');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ς/g,'σ');
-// Όσες δεν έχουν υλοποιηθεί μπαίνουν σε δύο κατηγορίες, με βάση το ακριβές pc του data.json. Το 60 πάει στη δεύτερη.
-const BANDS=[['b1','<60%'],['b2','>60%']];
-const fin=i=>i.s==='Υλοποιήθηκε',bi=i=>+i.pc<60?0:1;
+// Ανοικτές: «Σε εξέλιξη» όσες έχουν αυτό το s στο data.json (δεν ολοκληρώνονται έως το τέλος του 2027)· οι υπόλοιπες <60% ή >60% με βάση το pc. Το 60 πάει στο >60%.
+const BANDS=[['b1','<60%'],['b2','>60%'],['on','Σε εξέλιξη']];
+const fin=i=>i.s==='Υλοποιήθηκε',bi=i=>i.s==='Σε εξέλιξη'?2:+i.pc<60?0:1;
 const lab=i=>fin(i)?i.s:BANDS[bi(i)][1];
 const bc=i=>fin(i)?i.s:BANDS[bi(i)][0];
 // Στην ετικέτα κάθε ανοικτής φαίνεται το ακριβές ποσοστό· οι κατηγορίες μένουν για φίλτρα, ταξινόμηση και χρώματα.
-const pct=i=>fin(i)?i.s:i.pc+'%';
-const said=i=>fin(i)?i.s:'υλοποίηση '+pct(i);
+const pct=i=>fin(i)?i.s:(bi(i)===2?lab(i)+' · ':'')+i.pc+'%';
+const said=i=>fin(i)?i.s:(bi(i)===2?'σε εξέλιξη, ':'')+'υλοποίηση '+i.pc+'%';
 const used=a=>BANDS.map(([c,l])=>[c,l,a.filter(i=>lab(i)===l).length]).filter(b=>b[2]);
 let D=null,st={q:'',p:'',s:'',o:'p'};
 const avg=a=>Math.round(a.reduce((x,i)=>x+(Number(i.pc)||0),0)/a.length);
@@ -180,11 +180,11 @@ function render(){
  const q=norm(st.q.trim());
  let a=D.items.filter(i=>(!st.p||String(i.p)===st.p)&&(!st.s||lab(i)===st.s)&&(!q||norm([i.k||i.n,i.q,i.t,i.ft,i.d,i.w,JSON.stringify(i.x||'')].join(' ')).includes(q)));
  if(st.o==='n')a=[...a].sort((x,y)=>x.n-y.n);
- if(st.o==='s')a=[...a].sort((x,y)=>(fin(x)?2:bi(x))-(fin(y)?2:bi(y))||x.n-y.n);
+ if(st.o==='s')a=[...a].sort((x,y)=>(fin(x)?3:bi(x))-(fin(y)?3:bi(y))||x.n-y.n);
  if(st.o==='pc')a=[...a].sort((x,y)=>x.pc-y.pc||x.n-y.n);
  $('#count').textContent=a.length===D.items.length?'Εμφανίζονται και οι 168 ενέργειες.':`${a.length===1?"Εμφανίζεται":"Εμφανίζονται"} ${a.length} από τις 168 ενέργειες.`;
  let h='',last='';
- a.forEach(i=>{const g=st.o==='p'?`Πυλώνας ${i.p+1}: ${D.pillars[i.p].name} · ${i.q}`:st.o==='s'?(fin(i)?'Υλοποιήθηκαν':'Υλοποίηση '+lab(i)):'';if(g&&g!==last){h+=`<p class="grp">${esc(g)}</p>`;last=g}h+=card(i)});
+ a.forEach(i=>{const g=st.o==='p'?`Πυλώνας ${i.p+1}: ${D.pillars[i.p].name} · ${i.q}`:st.o==='s'?(fin(i)?'Υλοποιήθηκαν':(bi(i)===2?'':'Υλοποίηση ')+lab(i)):'';if(g&&g!==last){h+=`<p class="grp">${esc(g)}</p>`;last=g}h+=card(i)});
  $('#list').innerHTML=h||'<p>Καμία ενέργεια δεν ταιριάζει με την αναζήτηση.</p>';
 }
 function open(n){st={q:'',p:'',s:'',o:st.o};$('#q').value='';$('#fp').value='';setChip('');render();const d=document.getElementById(hid(D.items.find(i=>i.n===n)));if(d){d.open=true;d.scrollIntoView({block:'start'});d.querySelector('summary').focus()}}
@@ -196,7 +196,7 @@ function init(){
  $('#waf').innerHTML=[...D.items].sort((a,b)=>a.n-b.n).map(i=>`<button class="${bc(i)}" data-n="${i.n}" title="${esc(i.k)} ${esc(i.t)} (${esc(said(i))})" aria-label="Ενέργεια ${esc(i.k)}: ${esc(i.t)}, ${esc(said(i))}">${esc(i.k)}</button>`).join('');
  $('#waf').addEventListener('click',e=>{const b=e.target.closest('button');if(b)open(+b.dataset.n)});
  $('#pl').innerHTML=D.pillars.map((p,k)=>{const a=D.items.filter(i=>i.p===k),c=s=>a.filter(i=>i.s===s).length,w=s=>c(s)/a.length*100;
-  return `<button data-p="${k}" aria-label="Πυλώνας ${k+1}: ${esc(p.name)}, ${avg(a)}% υλοποίηση, ${a.length} ενέργειες"><span class="n">Πυλώνας ${k+1} · ${a.length} ενέργειες</span><h3>${esc(p.name)}</h3><span class="v">${avg(a)}%</span><div class="bar" aria-hidden="true"><span style="width:${w('Υλοποιήθηκε')}%;background:var(--ok)"></span>${used(a).slice().reverse().map(b=>`<span style="width:${b[2]/a.length*100}%;background:var(--${b[0]})"></span>`).join('')}</div><span class="n">${c('Υλοποιήθηκε')} υλοποιήθηκαν${used(a).map(b=>` · ${b[2]} στο ${esc(b[1]).replace('-','‑')}`).join('')}</span></button>`}).join('');
+  return `<button data-p="${k}" aria-label="Πυλώνας ${k+1}: ${esc(p.name)}, ${avg(a)}% υλοποίηση, ${a.length} ενέργειες"><span class="n">Πυλώνας ${k+1} · ${a.length} ενέργειες</span><h3>${esc(p.name)}</h3><span class="v">${avg(a)}%</span><div class="bar" aria-hidden="true"><span style="width:${w('Υλοποιήθηκε')}%;background:var(--ok)"></span>${used(a).slice().reverse().map(b=>`<span style="width:${b[2]/a.length*100}%;background:var(--${b[0]})"></span>`).join('')}</div><span class="n">${c('Υλοποιήθηκε')} υλοποιήθηκαν${used(a).map(b=>` · ${b[2]} ${b[0]==='on'?'σε εξέλιξη':'στο '+esc(b[1])}`).join('')}</span></button>`}).join('');
  $('#pl').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st.p=b.dataset.p;$('#fp').value=st.p;render();$('#explore').scrollIntoView()});
  $('#fp').innerHTML+=D.pillars.map((p,k)=>`<option value="${k}">${k+1}. ${esc(p.name)}</option>`).join('');
  $('#q').addEventListener('input',e=>{st.q=e.target.value;render()});
